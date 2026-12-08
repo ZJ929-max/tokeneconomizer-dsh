@@ -53,7 +53,7 @@ For the record, in case access has to be rebuilt:
 - It was pushed over SSH with a dedicated ed25519 key titled
   `tokeneconomizer-dsh 发布 … （2）`, using a forced update to replace the single
   web-created bootstrap commit with the real history.
-- The first commit is authored by `zij109 <zij109@outlook.com>` and carries
+- The first commit is authored by `zij109 <298210313+ZJ929-max@users.noreply.github.com>` and carries
   `Assisted-by: DeepSeek Harness (deepseek-flash)`.
 
 If you no longer need the key, remove it at <https://github.com/settings/keys>; nothing
