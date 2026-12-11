@@ -5,6 +5,8 @@
 > 本仓库：`dsh-tokeneconomizer` 0.3.1（MPL-2.0），`C:\dev\tokeneconomizer-dsh`。
 > 写这份文档的会话：`TokenEconomizer 完整迁移`（标记 3453），2026-11-23。
 > 状态口径：**三套机制都在，但都是「基本版」**；下面 G/B 两组就是「残缺」的具体清单。
+>
+> **2026-12-11 维护更新**：P1 已落地（0.3.2，提交 c189607）—— B0（版本号同源）、B1（noteSuccess 接线）、B2（still-stuck 固定在 2× 阈值）、B5（文案与行为对齐）均已修复；file-missing 进事实、事实带 source。0.3.3（99ce68b）又加了 foldMode: propose 默认、reserved: [tokeneconomizer] 与外部 fold-restore.mjs。下文 §2「现状」与 B 清单保留为**写这份文档时的快照**，不要再当作当前状态。
 
 ---
 
