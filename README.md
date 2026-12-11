@@ -1,5 +1,7 @@
 # TokenEconomizer for DSH
 
+> **English:** Token-saving mechanics for DeepSeek Harness: micro-skills, loop guard, tool folding.
+
 > **AI-generated code.** Every file here was written by an AI agent (a DeepSeek Harness
 > session on `deepseek-flash`), directed and published by a human. Read
 > [AI-DISCLOSURE.md](AI-DISCLOSURE.md) before relying on it — it records what was verified,
